@@ -42,7 +42,7 @@ listing:  #an example of listing external links
     - /people//jessica_reis.yml
     - /people/jean_baptiste_robin.yml
     - /people/giacomo_sellan.yml
-    - /people/clement_stahl.yml
+    # - /people/clement_stahl.yml
     - /people/daniel_vieira.yml
     
     
