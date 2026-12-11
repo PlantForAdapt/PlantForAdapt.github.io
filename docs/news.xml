@@ -9,8 +9,83 @@
 <link>https://PlantForAdapt.github.io/news.html</link>
 <atom:link href="https://PlantForAdapt.github.io/news.xml" rel="self" type="application/rss+xml"/>
 <description>Adapting planted forests with native species for resilient Amazonian territories in the face of global changes</description>
-<generator>quarto-1.9.38</generator>
-<lastBuildDate>Wed, 15 Apr 2026 03:00:00 GMT</lastBuildDate>
+<generator>quarto-1.10.18</generator>
+<lastBuildDate>Fri, 11 Dec 2026 04:00:00 GMT</lastBuildDate>
+<item>
+  <title>Postdoc opportunity: modelling Amazonian planted forests with TROLL</title>
+  <dc:creator>Sylvain Schmitt</dc:creator>
+  <link>https://PlantForAdapt.github.io/news/261211_postdoc/</link>
+  <description><![CDATA[ 
+
+
+
+
+<div class="columns">
+<div class="column" style="width:60%;">
+<p>We are recruiting! <strong>PlantForAdapt</strong> opens a <strong>2-year postdoctoral position</strong> at CIRAD, based in <strong>Manaus, Brazil</strong> (INPA), on the <strong>process-based modelling of Amazonian planted forests with native species under climate change</strong>, using the <a href="https://sylvainschmitt.github.io/rcontroll/">TROLL</a> forest simulator.</p>
+<p><strong>Application deadline: 29 January 2027.</strong></p>
+</div><div class="column" style="width:5%;">
+
+</div><div class="column" style="width:35%;">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="https://gmd.copernicus.org/articles/18/5143/2025/gmd-18-5143-2025-avatar-web.png" class="img-fluid figure-img" alt="Illustration of the TROLL forest simulator"></p>
+<figcaption><a href="https://gmd.copernicus.org/articles/18/5143/2025/">Source: Geoscientific Model Development 18, 5143 (2025)</a></figcaption>
+</figure>
+</div>
+</div>
+</div>
+<section id="the-project" class="level2">
+<h2 class="anchored" data-anchor-id="the-project">The project</h2>
+<p>Planted forests with native species can reconcile biodiversity conservation with a diversified supply of wood products, and increasing the diversity of planted species may improve their resilience to climate change. PlantForAdapt, an international (Brazil–France) and interdisciplinary project, studies the potential of native species, the effect of management choices on the dynamics and resilience of planted forests, and the barriers to adopting this practice. It builds on long-term inventories from experimental plantations in French Guiana and the Brazilian Amazon.</p>
+</section>
+<section id="the-position" class="level2">
+<h2 class="anchored" data-anchor-id="the-position">The position</h2>
+<p>The postdoctoral researcher will lead the process-based modelling of the project with TROLL, a spatially explicit, individual-based forest simulator, in order to:</p>
+<ul>
+<li>calibrate and evaluate TROLL for planted forests of native Amazonian species;</li>
+<li>project the demography of native species and planted forests under future climate scenarios;</li>
+<li>assess how species diversity shapes planted-forest responses to extreme climate events;</li>
+<li>improve the representation of regeneration and recruitment in TROLL.</li>
+</ul>
+<p>They will work closely with the project’s two PhD students, the TROLL development team and the wider consortium, and will be supervised by <strong>Sylvain Schmitt</strong> and <strong>Géraldine Derroire</strong> (CIRAD).</p>
+</section>
+<section id="key-information" class="level2">
+<h2 class="anchored" data-anchor-id="key-information">Key information</h2>
+<ul>
+<li><strong>Location:</strong> INPA, Manaus, Brazil</li>
+<li><strong>Start:</strong> 1 April 2027, for 2 years</li>
+<li><strong>Allowance:</strong> BRL 8,500 per month; research costs covered by the project</li>
+<li><strong>Profile:</strong> PhD in ecology, forest sciences, environmental modelling or related field; interest or experience in process-based vegetation modelling; strong R skills (C++ and HPC are a plus)</li>
+<li><strong>Open to all nationalities</strong>, with support from the host team for the Brazilian visa</li>
+</ul>
+</section>
+<section id="how-to-apply" class="level2">
+<h2 class="anchored" data-anchor-id="how-to-apply">How to apply</h2>
+<p>Send a single PDF (CV with publications, cover letter, one or two representative publications, and contacts of two to three referees) to sylvain.schmitt@cirad.fr and geraldine.derroire@cirad.fr <strong>before 29 January 2027</strong>. Applications are reviewed on a rolling basis.</p>
+<p>👉 <a href="https://github.com/PlantForAdapt/opportunities/blob/main/postdoc/PlantForAdapt_postdoc_call_application_EN.pdf">Read the full call 🇬🇧 (PDF)</a> 👉 <a href="https://github.com/PlantForAdapt/opportunities/blob/main/postdoc/PlantForAdapt_postdoc_call_application_PT.pdf">Read the full call 🇧🇷 (PDF)</a></p>
+<p>Please share this offer with potential candidates!</p>
+<!--Include social share buttons-->
+<!-- 
+AddToAny check more: https://www.addtoany.com/buttons/for/website 
+Using includes will make edits easier, will only need to add or remove button here if needed.
+https://quarto.org/docs/authoring/includes.html
+-->
+<div class="a2a_kit a2a_kit_size_32 a2a_default_style">
+<p><a class="a2a_dd" href="https://www.addtoany.com/share"></a> <a class="a2a_button_linkedin"></a> <a class="a2a_button_bluesky"></a> <a class="a2a_button_facebook"></a> <a class="a2a_button_copy_link"></a> <a class="a2a_button_email"></a></p>
+</div>
+<script async="" src="https://static.addtoany.com/menu/page.js"></script>
+
+
+</section>
+
+ ]]></description>
+  <category>news</category>
+  <category>opportunities</category>
+  <guid>https://PlantForAdapt.github.io/news/261211_postdoc/</guid>
+  <pubDate>Fri, 11 Dec 2026 04:00:00 GMT</pubDate>
+  <media:content url="https://gmd.copernicus.org/articles/18/5143/2025/gmd-18-5143-2025-avatar-web.png" medium="image" type="image/png"/>
+</item>
 <item>
   <title>PlantForAdapt funded by Velux Stiftung</title>
   <link>https://PlantForAdapt.github.io/news/260415_project_funded/</link>
@@ -47,7 +122,7 @@ https://quarto.org/docs/authoring/includes.html
  ]]></description>
   <category>news</category>
   <guid>https://PlantForAdapt.github.io/news/260415_project_funded/</guid>
-  <pubDate>Wed, 15 Apr 2026 03:00:00 GMT</pubDate>
+  <pubDate>Wed, 15 Apr 2026 04:00:00 GMT</pubDate>
   <media:content url="https://PlantForAdapt.github.io/news/260415_project_funded/logo_velux.png" medium="image" type="image/png" height="56" width="144"/>
 </item>
 </channel>
