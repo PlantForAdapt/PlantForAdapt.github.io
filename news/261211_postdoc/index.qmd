@@ -1,0 +1,67 @@
+---
+title: "Postdoc opportunity: modelling Amazonian planted forests with TROLL"
+description: "PlantForAdapt is recruiting a postdoctoral researcher in Manaus, Brazil"
+author: "Sylvain Schmitt"
+date: "2026-12-11"
+categories: [news, opportunities]
+image: "https://gmd.copernicus.org/articles/18/5143/2025/gmd-18-5143-2025-avatar-web.png"
+#css: /custom.css
+#draft: true
+---
+
+::::: {.columns}
+
+:::: {.column width="60%"}
+
+We are recruiting! **PlantForAdapt** opens a **2-year postdoctoral position** at CIRAD, based in **Manaus, Brazil** (INPA), on the **process-based modelling of Amazonian planted forests with native species under climate change**, using the [TROLL](https://sylvainschmitt.github.io/rcontroll/) forest simulator.
+
+**Application deadline: 29 January 2027.**
+
+::::
+
+:::: {.column width="5%"}
+::::
+
+:::: {.column width="35%"}
+![[Source: Geoscientific Model Development 18, 5143 (2025)](https://gmd.copernicus.org/articles/18/5143/2025/)](https://gmd.copernicus.org/articles/18/5143/2025/gmd-18-5143-2025-avatar-web.png){fig-alt="Illustration of the TROLL forest simulator"}
+::::
+
+:::::
+
+## The project
+
+Planted forests with native species can reconcile biodiversity conservation with a diversified supply of wood products, and increasing the diversity of planted species may improve their resilience to climate change. PlantForAdapt, an international (Brazil–France) and interdisciplinary project, studies the potential of native species, the effect of management choices on the dynamics and resilience of planted forests, and the barriers to adopting this practice. It builds on long-term inventories from experimental plantations in French Guiana and the Brazilian Amazon.
+
+## The position
+
+The postdoctoral researcher will lead the process-based modelling of the project with TROLL, a spatially explicit, individual-based forest simulator, in order to:
+
+- calibrate and evaluate TROLL for planted forests of native Amazonian species;
+- project the demography of native species and planted forests under future climate scenarios;
+- assess how species diversity shapes planted-forest responses to extreme climate events;
+- improve the representation of regeneration and recruitment in TROLL.
+
+They will work closely with the project's two PhD students, the TROLL development team and the wider consortium, and will be supervised by **Sylvain Schmitt** and **Géraldine Derroire** (CIRAD).
+
+## Key information
+
+- **Location:** INPA, Manaus, Brazil
+- **Start:** 1 April 2027, for 2 years
+- **Allowance:** BRL 8,500 per month; research costs covered by the project
+- **Profile:** PhD in ecology, forest sciences, environmental modelling or related field; interest or experience in process-based vegetation modelling; strong R skills (C++ and HPC are a plus)
+- **Open to all nationalities**, with support from the host team for the Brazilian visa
+
+## How to apply
+
+Send a single PDF (CV with publications, cover letter, one or two representative publications, and contacts of two to three referees) to sylvain.schmitt\@cirad.fr and geraldine.derroire\@cirad.fr **before 29 January 2027**. Applications are reviewed on a rolling basis.
+
+👉 [Read the full call 🇬🇧 (PDF)](https://github.com/PlantForAdapt/opportunities/blob/main/postdoc/PlantForAdapt_postdoc_call_application_EN.pdf)
+👉 [Read the full call 🇧🇷 (PDF)](https://github.com/PlantForAdapt/opportunities/blob/main/postdoc/PlantForAdapt_postdoc_call_application_PT.pdf)
+
+Please share this offer with potential candidates!
+
+
+
+<!--Include social share buttons-->
+
+{{< include /files/includes/_socialshare.qmd >}}
