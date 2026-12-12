@@ -4,7 +4,7 @@ description: "PlantForAdapt is recruiting a postdoctoral researcher in Manaus, B
 author: "Sylvain Schmitt"
 date: "2026-12-11"
 categories: [news, opportunities]
-image: "https://gmd.copernicus.org/articles/18/5143/2025/gmd-18-5143-2025-avatar-web.png"
+image: "troll.png"
 #css: /custom.css
 #draft: true
 ---
